@@ -1,0 +1,26 @@
+brand:
+  name: Junaira Bakes
+  slug: junaira-bakes
+  url: null
+  created: 2026-12-01
+  updated: 2026-12-01
+  category: home bakery
+  depth: lite
+  city: Darbhanga, Bihar
+  service_area: Chakka, Jorja and Baheri area, Darbhanga (delivery radius to confirm)
+  services:
+    - Celebration cakes
+    - Chocolate box treats
+  phone: "+91 84337 64132 (flyer; homepage currently uses a temporary test number)"
+  rating: null
+  offers: Designer drip cakes for birthdays, weddings and custom celebrations (flyer dated 2026-11-30)
+  updated: 2026-12-01
+files:
+  voice-profile.md: { updated: 2026-12-01, owner: start-here }
+  positioning.md: { updated: 2026-12-01, owner: start-here }
+  audience.md: { updated: 2026-12-01, owner: start-here }
+  competitors.md: { updated: 2026-12-01, owner: start-here }
+  stack.md: { updated: 2026-12-01, owner: start-here }
+  preferences.md: { updated: 2026-12-01, owner: start-here }
+  assets.md: { updated: 2026-12-01, owner: start-here }
+  learnings.md: { updated: 2026-12-01, owner: start-here }
