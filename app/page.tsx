@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { ArrowDown, ArrowUpRight, Mail, MapPin, Sparkles } from "lucide-react";
+import CakeGallery from "@/components/cake-gallery";
 import { orderMessage, site, whatsappOrderLink } from "@/lib/site";
 
 const cakes = [
@@ -7,86 +8,106 @@ const cakes = [
     src: "/Cute Bear Birthday Cake Close-Up.png",
     alt: "A bear-shaped cake made for a birthday celebration",
     name: "A little bear birthday",
+    width: 1211,
+    height: 1299,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.37 PM.jpeg",
+    src: "/Pastel party cake.jpeg",
     alt: "A pastel celebration cake decorated with colorful details",
     name: "Pastel party cake",
+    width: 720,
+    height: 1280,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.38 PM (1).jpeg",
+    src: "/Together, forever.jpeg",
     alt: "A pink anniversary cake decorated with roses and a couple topper",
     name: "Together, forever",
+    width: 900,
+    height: 1600,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.38 PM.jpeg",
+    src: "/A haldi celebration.jpeg",
     alt: "A yellow haldi celebration cake",
     name: "A haldi celebration",
+    width: 900,
+    height: 1600,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.39 PM (1).jpeg",
+    src: "/A butterfly birthday.jpeg",
     alt: "A pink butterfly cake made for a birthday celebration",
     name: "A butterfly birthday",
+    width: 720,
+    height: 1600,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.39 PM.jpeg",
-    alt: "A white celebration cake topped with a red rose",
-    name: "A rose for their day",
-  },
-  {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.41 PM.jpeg",
+    src: "/A little lavender magic.jpeg",
     alt: "A lavender cake decorated with fondant butterflies",
     name: "A little lavender magic",
+    width: 720,
+    height: 1280,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.42 PM (1).jpeg",
+    src: "/A rose-filled celebration.jpeg",
     alt: "A celebration display decorated with red rose petals",
     name: "A rose-filled celebration",
+    width: 900,
+    height: 1600,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.42 PM.jpeg",
+    src: "/Blue, with a little sparkle.png",
     alt: "A blue celebration cake decorated with colorful details",
     name: "Blue, with a little sparkle",
+    width: 941,
+    height: 1672,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.43 PM (1).jpeg",
+    src: "/Sparkling Aqua Sweetheart Cake.png",
     alt: "A mint cake topped with dark heart decorations",
     name: "A little mint and love",
+    width: 1312,
+    height: 1199,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.43 PM.jpeg",
+    src: "/Made for their favorite things.png",
     alt: "A blue character cake made for a birthday",
     name: "Made for their favorite things",
+    width: 941,
+    height: 1672,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.46 PM (1).jpeg",
+    src: "/A chocolate celebration.jpeg",
     alt: "A white cake decorated with chocolate and cream",
     name: "A chocolate celebration",
+    width: 899,
+    height: 1599,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.46 PM.jpeg",
+    src: "/Chocolate, made to share.png",
     alt: "A chocolate cake topped with chocolate decorations",
     name: "Chocolate, made to share",
+    width: 941,
+    height: 1672,
   },
   {
     src: "/Cozy Birthday Cake Celebration.png",
     alt: "A white birthday cake decorated with red roses and gold details",
     name: "A birthday wrapped in roses",
-  },
-  {
-    src: "/Handheld Blue Anniversary Cake Doodles.png",
-    alt: "A blue anniversary cake with a rose and gold anniversary topper",
-    name: "Together, always",
+    width: 941,
+    height: 1672,
   },
   {
     src: "/Sweet Surprises and Little Joys.png",
     alt: "A collage of chocolate treats and celebration gifts from Junaira Bakes",
     name: "Sweet surprises and little joys",
+    width: 941,
+    height: 1672,
   },
   {
-    src: "/WhatsApp Image 2026-11-27 at 7.59.44 PM.jpeg",
+    src: "/Sweet Moment Celebration Cake.png",
     alt: "A white celebration cake decorated with red roses and gold details",
-    name: "A cake dressed for the occasion",
+    name: "Sweet Moment Celebration Cake",
+    width: 1449,
+    height: 1086,
   },
 ];
 
@@ -98,10 +119,10 @@ export default function Home() {
       <header className="site-header">
         <a className="brand-lockup" href="#top" aria-label={`${site.name} home`}>
           <Image
-            src="/WhatsApp Image 2026-11-27 at 7.59.38 PM (1).jpeg"
-            alt="Pink anniversary cake by Junaira Bakes"
-            width={900}
-            height={1600}
+            src="/logo.png"
+            alt=""
+            width={818}
+            height={420}
             priority
           />
         </a>
@@ -134,7 +155,7 @@ export default function Home() {
           <div className="hero-photo-wrap">
             <Image
               className="hero-photo"
-              src="/WhatsApp Image 2026-11-27 at 7.59.44 PM.jpeg"
+              src="/Sweet Moment Celebration Cake.png"
               alt="A finished white celebration cake with red roses and gold details"
               fill
               priority
@@ -179,16 +200,7 @@ export default function Home() {
           </div>
           <p>Every celebration has its own little story. Here are a few cakes that got to be part of one.</p>
         </div>
-        <div className="gallery-grid">
-          {cakes.map((cake, index) => (
-            <figure className="gallery-card" key={cake.src}>
-              <div className="gallery-photo">
-                <Image src={cake.src} alt={cake.alt} fill sizes="(max-width: 760px) 80vw, (max-width: 1100px) 40vw, 25vw" />
-              </div>
-              <figcaption><span>0{index + 1}</span>{cake.name}</figcaption>
-            </figure>
-          ))}
-        </div>
+        <CakeGallery cakes={cakes} />
         <a className="gallery-order-link" href={whatsappOrderLink(orderMessage("a cake like one I saw on your website"))} target="_blank" rel="noreferrer">
           Have one in mind? Tell us about it <ArrowUpRight size={16} aria-hidden="true" />
         </a>
