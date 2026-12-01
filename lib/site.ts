@@ -1,4 +1,4 @@
-const whatsappNumber = "123456789"; // Demo number from the owner; replace before launch.
+const whatsappNumber = "9163350082"; // Demo number from the owner; replace before launch.
 
 export const site = {
   name: "Junaira Bakes",
