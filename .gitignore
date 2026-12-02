@@ -29,8 +29,3 @@ pnpm-debug.log*
 .DS_Store
 *.pem
 .vercel
-
-# agent tooling (local only)
-/.commandcode/
-/.agents/
-/skills-lock.json
