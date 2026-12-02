@@ -111,6 +111,8 @@ export default function CakeGallery({ cakes }: { cakes: Cake[] }) {
                   src={cake.src}
                   alt={cake.alt}
                   fill
+                  loading="lazy"
+                  quality={70}
                   sizes="(max-width: 1100px) 46vw, 32vw"
                 />
               </button>
@@ -169,6 +171,8 @@ export default function CakeGallery({ cakes }: { cakes: Cake[] }) {
                 alt={active.alt}
                 width={active.width}
                 height={active.height}
+                loading="lazy"
+                quality={75}
                 sizes="(max-width: 900px) 92vw, 640px"
                 className="lightbox-image"
               />

@@ -123,7 +123,6 @@ export default function Home() {
             alt=""
             width={818}
             height={420}
-            priority
           />
         </a>
         <nav className="desktop-nav" aria-label="Main navigation">
@@ -158,7 +157,8 @@ export default function Home() {
               src="/Sweet Moment Celebration Cake.png"
               alt="A finished white celebration cake with red roses and gold details"
               fill
-              priority
+              preload
+              quality={75}
               sizes="(max-width: 760px) 88vw, 48vw"
             />
           </div>
@@ -174,6 +174,8 @@ export default function Home() {
             src="/Nut-Topped Chocolate Box Treats.png"
             alt="A box of chocolate treats topped with nuts and chocolate pieces"
             fill
+            loading="lazy"
+            quality={70}
             sizes="(max-width: 760px) 100vw, 42vw"
           />
         </div>
